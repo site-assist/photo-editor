@@ -41,6 +41,18 @@ extension PhotoEditorViewController {
         present(navController, animated: true, completion: nil)
     }
 
+    @IBAction func rotateButtonPressed(_ sender: Any) {
+        currentRotationAngle += 90
+
+        guard let image = image else {
+            print("Image not found")
+            return
+        }
+
+        let rotatedImage = image.imageRotated(image, byDegrees: currentRotationAngle)
+        setImageView(image: rotatedImage)
+    }
+
     @IBAction func stickersButtonTapped(_ sender: Any) {
         addStickersViewController()
     }

@@ -32,6 +32,7 @@ public final class PhotoEditorViewController: UIViewController {
     
     //Controls
     @IBOutlet weak var cropButton: UIButton!
+    @IBOutlet weak var rotateButton: UIButton!
     @IBOutlet weak var stickerButton: UIButton!
     @IBOutlet weak var drawButton: UIButton!
     @IBOutlet weak var textButton: UIButton!
@@ -40,6 +41,7 @@ public final class PhotoEditorViewController: UIViewController {
     @IBOutlet weak var clearButton: UIButton!
     
     @objc public var image: UIImage?
+    var currentRotationAngle: CGFloat = 0
     /**
      Array of Stickers -UIImage- that the user will choose from
      */
